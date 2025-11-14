@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/InteractiveStreamGraph/static/css/main.0fe46769.css",
+    "main.js": "/InteractiveStreamGraph/static/js/main.dcb4d5ae.js",
+    "index.html": "/InteractiveStreamGraph/index.html",
+    "main.0fe46769.css.map": "/InteractiveStreamGraph/static/css/main.0fe46769.css.map",
+    "main.dcb4d5ae.js.map": "/InteractiveStreamGraph/static/js/main.dcb4d5ae.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0fe46769.css",
+    "static/js/main.dcb4d5ae.js"
+  ]
+}
